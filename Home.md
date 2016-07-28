@@ -7,4 +7,4 @@ This is CSS design awards: [Cool Codes](http://www.cssdesignawards.com/articles/
 
 This is code pen, for they have a wide variety of ideas:  [Code Pen](http://codepen.io/). 
 
-Used this template for my website but had to change the -3w into real html code: [Template Here](http://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_parallax&stacked=h).
+Used this template for my website but had to change some things: [Template Here](http://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_templates_parallax&stacked=h).
